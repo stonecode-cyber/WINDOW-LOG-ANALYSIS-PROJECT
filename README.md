@@ -128,4 +128,4 @@ Due to the extensive nature of this practical lab, including Windows Security Ev
 
 This project demonstrates how Windows Event Logs and Sysmon provide essential visibility into endpoint activities. By correlating authentication events, account modifications, process execution, file activity, and network connections, SOC analysts can identify suspicious behaviour and reconstruct an attack sequence.
 
-> **Effective log analysis goes beyond identifying individual events. Correlating evidence across multiple log sources is what helps SOC analysts uncover attacker behaviour, understand the attack chain, and support effective incident response.**
+ **Effective log analysis goes beyond identifying individual events. Correlating evidence across multiple log sources is what helps SOC analysts uncover attacker behaviour, understand the attack chain, and support effective incident response.**
